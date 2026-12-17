@@ -1,0 +1,28 @@
+{
+  "name": "websocket",
+  "version": "1.0.0",
+  "description": "Chat en tiempo real realizado con Node.js y Socket.io",
+  "main": "server.js",
+  "scripts": {
+   
+  "start": "node server.js",
+  "dev": "node --watch server.js"
+},
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manugamer20004-code/WebSocket.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/manugamer20004-code/WebSocket/issues"
+  },
+  "homepage": "https://github.com/manugamer20004-code/WebSocket#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
