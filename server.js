@@ -17,9 +17,9 @@ io.on("connection", (socket) => {
   console.log("Usuario conectado:", socket.id);
 
   // Cuando un usuario envía un mensaje, se lo reenviamos a TODOS
-  socket.on("mensaje", (texto) => {
-    io.emit("mensaje", texto);
-  });
+  socket.on("mensaje", (datos) => {
+  io.emit("mensaje", datos); 
+});
 
   socket.on("disconnect", () => {
     console.log("Usuario desconectado:", socket.id);
